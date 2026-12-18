@@ -16,11 +16,12 @@ Although I had been using Microsoft Windows all my life previously.
 [![Itch.io](https://img.shields.io/badge/Itch-%23FF0B34.svg?style=for-the-badge&logo=Itch.io&logoColor=white)](https://nikaxe.itch.io/)
 
 ## 🔭 I’m currently working on...
-![Fling And Fight](https://raw.githubusercontent.com/Nikaxe-Dev/Fling-And-Fight/main/Banner.png)
 
-Fling And Fight, an open source multiplayer mayhem filled physics game. The game centers around a mechanic known as a grabline, which allows you to grab and throw objects from a certain range in a similar fashion to the gmod physics gun.
+Nothing, actually. FaF was canceled due to overscope and burnout, so I'm not quite rushing towards a new gigantic project.
 
-It started out as a Roblox game, but when their new publishing requirements were announced it was released around 6 months early in a very unfinished state. Now I am remaking it in Godot, where the only limits are of my imagination.
+Before starting something new, I figure I might look into my other lesser developed hobbies, such as art & music.
+
+As of writing this it is the summer holidays in NZ, where I live. The perfect time to relax with some other hobbies.
 
 ## 💾 I know...
 
@@ -49,7 +50,6 @@ It started out as a Roblox game, but when their new publishing requirements were
 
 ## 🌱 I am learning how to use:
 ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
-![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
 
 
 
